@@ -27,4 +27,4 @@ Muito prazer! Me chamo Diogo, sou carioca, desenvolvedor e analista de dados. Tr
 ![Top Langs](https://github-readme-stats-beta-plum-25.vercel.app/api/top-langs/?username=diogobessaft1&layout=compact&theme=dracula&bg_color=0d1117&title_color=fff)
 
 ## 👋🏼 Connect with me • Conecte-se comigo 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-bessa/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogo-bessa-oliveira/)
